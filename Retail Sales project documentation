@@ -1,0 +1,29 @@
+Retail Sales Data Analysis – Data Cleaning Project
+Project Overview
+This project is on cleaning and validating of retail sales dataset using Microsoft Excel. The objective is to  identify data issues, correct inconsistencies, quarantine incomplete records and prepare a clean dataset.
+ Tools Used
+•	Microsoft Excel
+•	Excel formulas
+•	Data validation
+•	Conditional formatting
+Input Dataset
+The project started with an original dataset containing 525 records.
+The dataset was inspected for:
+•	Duplicate Order IDs
+•	Missing Unit Prices
+•	Invalid dates
+Data Cleaning Process
+1.	Inspected the original dataset.
+2.	Identified and removed duplicate records.
+3.	Identified records with missing Unit Prices.
+4.	Moved incomplete records to a quarantine worksheet.
+5.	Checked and validated date formats.
+6.	Checked Unit Prices for missing values.
+7.	Prepared the cleaned dataset.
+Assumptions
+•	Dates are interpreted in DD/MM/YYYY format.
+•	Missing Unit Prices are not assumed to be zero.
+•	Records with missing Unit Prices are quarantined.
+•	Order IDs are used to identify duplicate orders.
+Conclusion
+This project demonstrates practical data cleaning and validation skills using Microsoft Excel. It establishes a structured process for preparing reliable retail sales data for further analysis.
